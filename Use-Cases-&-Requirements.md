@@ -24,7 +24,7 @@ _These are operations that need to be supported for the staff of the financial i
 1. A customer downloads an app and uses the App and information they have on hand to become a “member” of the bank or a customer of record.
  * In the Back office interface, Customer Account Opening Workflow is monitored via screens showing number of apps downloaded, apps configured, logins attempted, information confirmed, etc.
  * To support this, Configuration of Account Opening Workflow (which steps, which information, bot training, etc)
-Queue of customers awaiting manual approvals with workflow configuration
+ * Queue of customers awaiting manual approvals with workflow configuration
 
 
 2. Customers make payments, do transfers to other accounts, set up auto-payments and do other financial transaction configurations.
@@ -33,7 +33,7 @@ Queue of customers awaiting manual approvals with workflow configuration
  * Generate risk compliance report according to requirements of internal audit and risk compliance office
  * Requires a configuration screen for setting anomalous activity settings or integration with third party app that does this function
 3. Customers are able to access different products with different terms on a promotional or regular basis
- * Back office configures a Product and its terms
+ * Back office configures a Product and its terms (similar to how functionality is currently within)
  * Back office configures how the product would appear on a screen within an advert window including upload of graphics
  * Back office promotes from preview to active the product offering on the platform for a specified offering period
 4. Personnel at the Bank are able to manage the overall portfolio at the bank
@@ -46,3 +46,17 @@ Queue of customers awaiting manual approvals with workflow configuration
  * Help Desk Transaction Review via the ability to “shadow access the customer account”
  * Recording of a transaction with appropriate controls
  * Configuration for back office to set limits on approvals, workflow steps, integration
+
+
+* As a <stakeholder> I want to <action> so that <reason>
+* As a Customer Support Representative (CSR), I want to be able view a client overview page so that I can see a summary of all the accounts they have opening. 
+* As a CSR, I want to be able to manually create a new customer account so that I can assist customers that weren't able to do it via the online or mobile channels. 
+* As a CSR, I want to be able to manually open a new loan account so that I can assist customers that weren't able to do it via the online or mobile channels.
+* As a CSR, I want to be able to manually open a new transactional account so that I can assist customers that weren't able to do it via the online or mobile channels.
+* As a CSR, I want to receive notifications so that I know when I need to take action on a certain account.
+* As a CSR, I want to receive reminders so that I can proactively take action on customers I'm supporting.
+* As a CSR, I want to view the details of a loan account so that I can help a customer troubleshoot and service his/her account. 
+* As a CSR, I want to view the details of a savings account so I can help a customer troubleshoot and service his/her account. 
+* As a CSR, I want to view a listing of all customer accounts and sort/filter them by status so I can find customers more quickly.
+* As a CSR, I want to view a list of all customer accounts and search through them so I
+
