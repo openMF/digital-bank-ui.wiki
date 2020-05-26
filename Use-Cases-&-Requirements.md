@@ -19,8 +19,6 @@ _These are operations that need to be supported for the staff of the financial i
 * _Use cases related to customer-facing self-service operations are tracked as part of our online and mobile banking apps._ 
 * _Likewise, the subsequent list details out the use cases that must be supported which are common with the Mifos X Web App but need to be designed with a focus on individual customer accounts._
 
-### Customer Account Creation
-
 1. A customer downloads an app and uses the App and information they have on hand to become a “member” of the bank or a customer of record.
  * In the Back office interface, Customer Account Opening Workflow is monitored via screens showing number of apps downloaded, apps configured, logins attempted, information confirmed, etc.
  * To support this, Configuration of Account Opening Workflow (which steps, which information, bot training, etc)
@@ -47,8 +45,8 @@ _These are operations that need to be supported for the staff of the financial i
  * Recording of a transaction with appropriate controls
  * Configuration for back office to set limits on approvals, workflow steps, integration
 
+## General User Stories
 
-* As a <stakeholder> I want to <action> so that <reason>
 * As a Customer Support Representative (CSR), I want to be able view a client overview page so that I can see a summary of all the accounts they have opening. 
 * As a CSR, I want to be able to manually create a new customer account so that I can assist customers that weren't able to do it via the online or mobile channels. 
 * As a CSR, I want to be able to manually open a new loan account so that I can assist customers that weren't able to do it via the online or mobile channels.
@@ -58,5 +56,5 @@ _These are operations that need to be supported for the staff of the financial i
 * As a CSR, I want to view the details of a loan account so that I can help a customer troubleshoot and service his/her account. 
 * As a CSR, I want to view the details of a savings account so I can help a customer troubleshoot and service his/her account. 
 * As a CSR, I want to view a listing of all customer accounts and sort/filter them by status so I can find customers more quickly.
-* As a CSR, I want to view a list of all customer accounts and search through them so I
+* As a CSR, I want to view a list of all customer accounts and search through them so I can drill down into individual customers. 
 
