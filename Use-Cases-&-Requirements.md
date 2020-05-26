@@ -22,9 +22,11 @@ _These are operations that need to be supported for the staff of the financial i
 ### Customer Account Creation
 
 * A customer downloads an app and uses the App and information they have on hand to become a “member” of the bank or a customer of record.
-** In the Back office interface, Customer Account Opening Workflow is monitored via screens showing number of apps downloaded, apps configured, logins attempted, information confirmed, etc.
-To support this, Configuration of Account Opening Workflow (which steps, which information, bot training, etc)
+ * In the Back office interface, Customer Account Opening Workflow is monitored via screens showing number of apps downloaded, apps configured, logins attempted, information confirmed, etc.
+ * To support this, Configuration of Account Opening Workflow (which steps, which information, bot training, etc)
 Queue of customers awaiting manual approvals with workflow configuration
+
+
 Customers make payments, do transfers to other accounts, set up auto-payments and do other financial transaction configurations
 Back office personnel see various reports of customer activity, system auto-detects anomalous activity, and can flag certain activities
 Generate the SAR (suspicious activity reports required by the banking supervisory institutions)
