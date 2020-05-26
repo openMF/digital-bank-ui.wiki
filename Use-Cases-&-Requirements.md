@@ -13,3 +13,6 @@ A new reference user interface on Fineract CN for staff of financial institution
 * Follow Angular Material guidelines but have a clean, simple, modern UI.
 * Design should be flexible and modular in supporting the operations of different users and personas. 
 * Design should be more activity-driven and notification-based to empower staff to effectively perform their duties. 
+
+## Digital-Bank Specific Use Cases
+_These are operations that need to be supported for the staff of the financial institution. Use cases related to customer-facing self-service operations are tracked as part of our online and mobile banking apps. Likewise, the subsequent list details out the use cases that must be supported which are common with the Mifos X Web App but need to be designed with a focus on individual customer accounts. _
