@@ -9,5 +9,6 @@ Fineract CN is an evolving project, and more microservices can be added in the f
 * Google maps/leaflet + OpenStreetMap support for showing and location office addresses, customer addresses, etc.
 * Translation support. For reference check [web-app](https://github.com/openMF/web-app)
 * Email and SMS notifications.
+* Writing unit tests. For reference check [fims-web-app](https://github.com/apache/fineract-cn-fims-web-app/)
 
 **Note:** The original code for [fims-web-app](https://github.com/apache/fineract-cn-fims-web-app/) contains a few sections which haven't been implemented and can be used. Specifically, we have teller management, loan management, and accounting section code which can be reused. We don't need group management and employee management as they do not align with our requirements. Also, [web-app](https://github.com/openMF/web-app) has most of the accounting section fairly well implemented and can be used as a reference.
