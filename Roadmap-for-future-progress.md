@@ -3,7 +3,7 @@
 
 Future contributors can start by going through Fineract CN [project structure](https://cwiki.apache.org/confluence/display/FINERACT/Fineract+CN+Project+Structure#FineractCNProjectStructure-identity) and [API docs](https://izakey.github.io/fineract-cn-api-docs-site/).
 Fineract CN is an evolving project, and more microservices can be added in the future, which can be used in the digital-bank. Also, go through use-cases [wiki page](https://github.com/openMF/digital-bank-ui/wiki/Use-Cases-&-Requirements) for the digital bank. This [issue tracker](https://github.com/openMF/digital-bank-ui/projects/1) features we might want in the future.
-* Savings accounts in customers use mock data, which need to be changed to get data from Fineract CN once it has been implemented in Fineract CN.
+* Savings accounts activity uses mock data, which need to be changed to get data from Fineract CN once it has been implemented in Fineract CN.
 * Loan accounts/product management, and mainly the accounting section (see Note below) are important features, and a lot more can be done with accounting.
 * Currently Dashboard uses some mock data and needs to be constantly changed to be aligned with the current progress with the app. It is one of the most important parts of the app.
   * Dashboard should contain easy ways to monitor the most important parts of the app, namely customer activity, product information, pending tasks, frequently used features, accounting activity, etc.
