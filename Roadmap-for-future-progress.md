@@ -1,4 +1,4 @@
-[Live version](https://www.enlistabank.com/). Ask credentials in mifos mailing list.
+[Live version](https://www.enlistabank.com/). Ask credentials in mifos mailing list.   
 [Current progress video](https://www.youtube.com/watch?v=9YEiEyXQ7r4)
 
 Future contributors can start by going through Fineract CN [project structure](https://cwiki.apache.org/confluence/display/FINERACT/Fineract+CN+Project+Structure#FineractCNProjectStructure-identity) and [API docs](https://izakey.github.io/fineract-cn-api-docs-site/).
