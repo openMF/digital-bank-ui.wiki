@@ -1,5 +1,5 @@
 [Live version](https://www.enlistabank.com/). Ask credentials in mifos mailing list.   
-[Current progress video](https://www.youtube.com/watch?v=qdAOkgvLDJs&t=5848s)
+[Current progress video](https://www.youtube.com/watch?v=WFxcdD38CfE&t=926s)
 
 Future contributors can start by going through Fineract CN [project structure](https://cwiki.apache.org/confluence/display/FINERACT/Fineract+CN+Project+Structure#FineractCNProjectStructure-identity) and [API docs](https://izakey.github.io/fineract-cn-api-docs-site/).
 Fineract CN is an evolving project, and more microservices can be added in the future, which can be used in the digital-bank. Also, go through use-cases [wiki page](https://github.com/openMF/digital-bank-ui/wiki/Use-Cases-&-Requirements) for the digital bank. This [issue tracker](https://github.com/openMF/digital-bank-ui/projects/1) features we might want in the future.
